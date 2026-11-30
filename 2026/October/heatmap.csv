@@ -34,7 +34,7 @@ index,variable,group,daily_score,n_tracks,n_utracks,daily_dur,artist_score,value
 32,Van Der Graaf Generator,4,0.0,0.0,0.0,0.0,0.0,0
 33,Heaven 17,4,27.07,3.0,3.0,13.14,248.68,3
 34,The Police,4,0.0,0.0,0.0,0.0,0.0,0
-35,The Beatles,4,64.5,8.0,8.0,21.259999999999998,241.07,7
+35,The Beatles,4,64.5,8.0,8.0,21.26,241.07,7
 36,Mal Waldron,4,0.0,0.0,0.0,0.0,0.0,0
 37,Franco Battiato,4,0.0,0.0,0.0,0.0,0.0,0
 38,Neil Young,4,0.0,0.0,0.0,0.0,0.0,0
@@ -59,7 +59,7 @@ index,variable,group,daily_score,n_tracks,n_utracks,daily_dur,artist_score,value
 57,Franco Battiato,6,0.0,0.0,0.0,0.0,0.0,0
 58,Neil Young,6,77.42,9.0,9.0,45.24,209.12,8
 59,New Order,6,0.0,0.0,0.0,0.0,0.0,0
-60,The Human League,7,27.89,3.0,3.0,15.760000000000002,1019.65,3
+60,The Human League,7,27.89,3.0,3.0,15.76,1019.65,3
 61,Propaganda,7,0.0,0.0,0.0,0.0,0.0,0
 62,Van Der Graaf Generator,7,0.0,0.0,0.0,0.0,0.0,0
 63,Heaven 17,7,10.12,1.0,1.0,5.07,248.68,2
@@ -69,7 +69,7 @@ index,variable,group,daily_score,n_tracks,n_utracks,daily_dur,artist_score,value
 67,Franco Battiato,7,0.0,0.0,0.0,0.0,0.0,0
 68,Neil Young,7,9.68,1.0,1.0,4.09,209.12,1
 69,New Order,7,0.0,0.0,0.0,0.0,0.0,0
-70,The Human League,8,56.99,8.0,5.0,38.980000000000004,1019.65,6
+70,The Human League,8,56.99,8.0,5.0,38.98,1019.65,6
 71,Propaganda,8,0.0,0.0,0.0,0.0,0.0,0
 72,Van Der Graaf Generator,8,0.0,0.0,0.0,0.0,0.0,0
 73,Heaven 17,8,0.0,0.0,0.0,0.0,0.0,0
@@ -90,7 +90,7 @@ index,variable,group,daily_score,n_tracks,n_utracks,daily_dur,artist_score,value
 88,Neil Young,9,0.0,0.0,0.0,0.0,0.0,0
 89,New Order,9,0.0,0.0,0.0,0.0,0.0,0
 90,The Human League,10,53.04,6.0,6.0,30.89,1019.65,6
-91,Propaganda,10,17.89,2.0,2.0,6.970000000000001,426.18,2
+91,Propaganda,10,17.89,2.0,2.0,6.97,426.18,2
 92,Van Der Graaf Generator,10,0.0,0.0,0.0,0.0,0.0,0
 93,Heaven 17,10,35.69,4.0,4.0,18.43,248.68,4
 94,The Police,10,9.69,1.0,1.0,4.12,243.65,1
@@ -105,7 +105,7 @@ index,variable,group,daily_score,n_tracks,n_utracks,daily_dur,artist_score,value
 103,Heaven 17,11,0.0,0.0,0.0,0.0,0.0,0
 104,The Police,11,0.0,0.0,0.0,0.0,0.0,0
 105,The Beatles,11,33.83,4.0,4.0,12.4,241.07,4
-106,Mal Waldron,11,68.12,7.0,7.0,67.71000000000001,228.34,7
+106,Mal Waldron,11,68.12,7.0,7.0,67.71,228.34,7
 107,Franco Battiato,11,0.0,0.0,0.0,0.0,0.0,0
 108,Neil Young,11,0.0,0.0,0.0,0.0,0.0,0
 109,New Order,11,19.09,2.0,2.0,10.21,201.9,2
@@ -129,7 +129,7 @@ index,variable,group,daily_score,n_tracks,n_utracks,daily_dur,artist_score,value
 127,Franco Battiato,13,0.0,0.0,0.0,0.0,0.0,0
 128,Neil Young,13,0.0,0.0,0.0,0.0,0.0,0
 129,New Order,13,0.0,0.0,0.0,0.0,0.0,0
-130,The Human League,14,27.23,3.0,3.0,13.629999999999999,1019.65,3
+130,The Human League,14,27.23,3.0,3.0,13.63,1019.65,3
 131,Propaganda,14,0.0,0.0,0.0,0.0,0.0,0
 132,Van Der Graaf Generator,14,0.0,0.0,0.0,0.0,0.0,0
 133,Heaven 17,14,0.0,0.0,0.0,0.0,0.0,0
@@ -141,7 +141,7 @@ index,variable,group,daily_score,n_tracks,n_utracks,daily_dur,artist_score,value
 139,New Order,14,0.0,0.0,0.0,0.0,0.0,0
 140,The Human League,15,19.17,2.0,2.0,10.45,1019.65,2
 141,Propaganda,15,0.0,0.0,0.0,0.0,0.0,0
-142,Van Der Graaf Generator,15,22.69,2.0,2.0,21.939999999999998,355.24,3
+142,Van Der Graaf Generator,15,22.69,2.0,2.0,21.94,355.24,3
 143,Heaven 17,15,0.0,0.0,0.0,0.0,0.0,0
 144,The Police,15,0.0,0.0,0.0,0.0,0.0,0
 145,The Beatles,15,0.0,0.0,0.0,0.0,0.0,0
@@ -169,7 +169,7 @@ index,variable,group,daily_score,n_tracks,n_utracks,daily_dur,artist_score,value
 167,Franco Battiato,17,0.0,0.0,0.0,0.0,0.0,0
 168,Neil Young,17,0.0,0.0,0.0,0.0,0.0,0
 169,New Order,17,0.0,0.0,0.0,0.0,0.0,0
-170,The Human League,18,59.48,7.0,7.0,28.689999999999998,1019.65,6
+170,The Human League,18,59.48,7.0,7.0,28.69,1019.65,6
 171,Propaganda,18,0.0,0.0,0.0,0.0,0.0,0
 172,Van Der Graaf Generator,18,63.45,7.0,6.0,64.35,355.24,7
 173,Heaven 17,18,0.0,0.0,0.0,0.0,0.0,0
